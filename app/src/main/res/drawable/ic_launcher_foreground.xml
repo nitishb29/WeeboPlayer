@@ -1,0 +1,60 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Play Triangle (Material 3 Primary Container with Primary Rim) -->
+    <path
+        android:pathData="M43.5,29.5 L79.5,52.3 C81,53.2 81,54.8 79.5,55.7 L43.5,78.5 C41.7,79.6 39.5,78.3 39.5,76.2 L39.5,31.8 C39.5,29.7 41.7,28.4 43.5,29.5 Z"
+        android:strokeWidth="2.4"
+        android:strokeLineJoin="round">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="39.5"
+                android:startY="30"
+                android:endX="80"
+                android:endY="78"
+                android:type="linear">
+                <item android:offset="0.0" android:color="@android:color/system_accent1_600" />
+                <item android:offset="1.0" android:color="@android:color/system_accent1_800" />
+            </gradient>
+        </aapt:attr>
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="39.5"
+                android:startY="29"
+                android:endX="80"
+                android:endY="79"
+                android:type="linear">
+                <item android:offset="0.0" android:color="@android:color/system_accent1_200" />
+                <item android:offset="1.0" android:color="@android:color/system_accent2_200" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Cutout Shadow Behind "W" for Clean Layer Separation -->
+    <path
+        android:fillColor="@android:color/system_neutral1_900"
+        android:pathData="M26.5,37.5 H34 L39.5,57.5 L45.7,43.5 H49.3 L55.5,57.5 L61,37.5 H68.5 L58.5,73.5 H53 L47.5,56.5 L42,73.5 H36.5 Z" />
+
+    <!-- Geometric "W" (Material 3 On-Primary-Container / Primary Tonal Fill) -->
+    <path
+        android:pathData="M25,36 H32.5 L38,56 L44.2,42 H47.8 L54,56 L59.5,36 H67 L57,72 H51.5 L46,55 L40.5,72 H35 Z"
+        android:strokeWidth="1.2"
+        android:strokeColor="@android:color/system_accent1_100"
+        android:strokeLineJoin="round">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="25"
+                android:startY="36"
+                android:endX="67"
+                android:endY="72"
+                android:type="linear">
+                <item android:offset="0.0" android:color="@android:color/system_accent1_100" />
+                <item android:offset="1.0" android:color="@android:color/system_accent1_300" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

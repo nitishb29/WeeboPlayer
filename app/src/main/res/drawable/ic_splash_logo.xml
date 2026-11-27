@@ -1,0 +1,77 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="240dp"
+    android:height="240dp"
+    android:viewportWidth="240"
+    android:viewportHeight="240">
+
+    <!-- Material 3 Surface Container Squircle Badge -->
+    <path
+        android:pathData="M84,56 H156 A28,28 0 0 1 184,84 V156 A28,28 0 0 1 156,184 H84 A28,28 0 0 1 56,156 V84 A28,28 0 0 1 84,56 Z"
+        android:strokeWidth="2"
+        android:strokeColor="@android:color/system_accent1_700">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="120"
+                android:centerY="120"
+                android:gradientRadius="90"
+                android:type="radial">
+                <item android:offset="0.0" android:color="@android:color/system_neutral1_800" />
+                <item android:offset="1.0" android:color="@android:color/system_neutral1_900" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Play Triangle (Primary Container + Primary Rim) -->
+    <path
+        android:pathData="M103,83 L158,117.5 C160,118.7 160,121.3 158,122.5 L103,157 C100.5,158.6 97.5,156.8 97.5,153.9 L97.5,86.1 C97.5,83.2 100.5,81.4 103,83 Z"
+        android:strokeWidth="3"
+        android:strokeLineJoin="round">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="97.5"
+                android:startY="83"
+                android:endX="159"
+                android:endY="157"
+                android:type="linear">
+                <item android:offset="0.0" android:color="@android:color/system_accent1_600" />
+                <item android:offset="1.0" android:color="@android:color/system_accent1_800" />
+            </gradient>
+        </aapt:attr>
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="97.5"
+                android:startY="83"
+                android:endX="159"
+                android:endY="157"
+                android:type="linear">
+                <item android:offset="0.0" android:color="@android:color/system_accent1_200" />
+                <item android:offset="1.0" android:color="@android:color/system_accent2_200" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Cutout Shadow Behind "W" -->
+    <path
+        android:fillColor="@android:color/system_neutral1_900"
+        android:pathData="M75,94 H86 L94,124 L103.5,103 H109.5 L119,124 L127,94 H138 L123,148 H115 L106.5,123 L98,148 H90 Z" />
+
+    <!-- Geometric "W" -->
+    <path
+        android:pathData="M73,92 H84 L92,122 L101.5,101 H107.5 L117,122 L125,92 H136 L121,146 H113 L104.5,121 L96,146 H88 Z"
+        android:strokeWidth="1.6"
+        android:strokeColor="@android:color/system_accent1_100"
+        android:strokeLineJoin="round">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="73"
+                android:startY="92"
+                android:endX="136"
+                android:endY="146"
+                android:type="linear">
+                <item android:offset="0.0" android:color="@android:color/system_accent1_100" />
+                <item android:offset="1.0" android:color="@android:color/system_accent1_300" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>
